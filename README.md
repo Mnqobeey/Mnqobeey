@@ -45,7 +45,7 @@ A document approval and reporting workspace for invoice and credit-note processi
 
 **React · Node.js · Supabase · Document Workflows · Applied AI**
 
-[View repository →](https://github.com/Mnqobeey/Docflow-AI)
+[View portfolio case study →](https://mnqobeey.netlify.app/#work)
 
 ---
 

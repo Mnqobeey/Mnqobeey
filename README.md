@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,45:111111,100:C9A227&height=215&section=header&text=THANDOKUHLE%20MNTAMBO&fontSize=44&fontColor=F3D36B&fontAlignY=36&desc=QA%20%E2%80%A2%20APPLIED%20AI%20%E2%80%A2%20DATA%20%E2%80%A2%20SOLUTION%20ENGINEERING&descSize=14&descAlignY=56&descColor=E8E8E8" alt="Thandokuhle Mntambo" />
 
 
-**Junior Solution Engineer @ PCG | MindRift**  
+**Solution Engineer @ PCG | MindRift**  
 BCom Honours - Information Systems & Business Management
 
 <br/>
